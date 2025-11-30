@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contact — 100SMILES Dental Care</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <!--<img src="images/logo.png" alt="100SMILES Dental Care Logo" class="logo">--->
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="articles.html">Articles</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap content">
+  <h1>Contact & Bookings</h1>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Get in touch</h3>
+      <p><strong>Phone:</strong> 07 5000 5599<br>
+      <strong>Email:</strong> <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+      <p><strong>Address:</strong> 33 Fantail Street, Razole QLD</p>
+      <p><strong>Trading Hours:</strong><br>Mon–Fri 8:30am–6:30pm<br>Sat–Sun 8:30am–1:00pm</p>
+    </div>
+    <div class="contact-card">
+      <h3>Book an appointment</h3>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+      <p class="small">This form is a placeholder — configure server-side handling to receive messages.</p>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2025 100SMILES Dental Care</p>
+  </div>
+</footer>
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert('Thank you! This form is a placeholder — configure form handling before use.');
+});
+</script>
+</body>
+</html>
